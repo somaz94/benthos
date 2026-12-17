@@ -33,6 +33,7 @@ func ReadFile(f fs.FS, name string) ([]byte, error) {
 	if err != nil {
 		return nil, err
 	}
+	defer i.Close()
 	return io.ReadAll(i)
 }
 

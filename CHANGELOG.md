@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file.
 
 ## Unreleased
 
+### Fixed
+
+- CLI: With `--watcher` on Linux, a config file that is replaced by a rename or by a Kubernetes ConfigMap update is now reloaded promptly. Config files were left open until they were garbage collected, which held back the event that the watcher relies on. (@somaz94)
+
 ## 4.86.0 - 2026-12-07
 
 ### Added
